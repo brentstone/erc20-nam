@@ -1,0 +1,36 @@
+# Compiler output
+/out/
+/cache/
+
+# Deployment artifacts (may contain sensitive data)
+/broadcast/
+
+# Environment files (contain private keys)
+.env
+.env.*
+!.env.example
+
+# Node modules (if using npm/hardhat alongside)
+/node_modules/
+
+# Coverage reports
+/coverage/
+lcov.info
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Foundry artifacts that shouldn't be committed
+/artifacts/
+
+# Gas snapshots (optional - remove this line if you want to track gas changes)
+.gas-snapshot
+
